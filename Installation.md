@@ -19,9 +19,20 @@ Followings are not suppored when running with hhvm (rest are working and unit te
 
 
 ## Installation
+This package is preferably installed via Composer by adding `swiftcore-lib/php-jose` in your project's composer.json:
 
-Preferrable way to install via Composer:
+```
+{
+    "require": {
+        "swiftcore-lib": "^1.0"
+    }
+}
+```
+and then run `composer install` or `composer update` to update your local vendor files;
+
+Or command line:
 
 ```
 composer require swiftcore-lib/php-jose
 ```
+
